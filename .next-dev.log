@@ -1,0 +1,12 @@
+
+> nextjs-starter-pack@0.1.0 dev
+> next dev --hostname 127.0.0.1 --port 3000
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 921ms
+Creating turbopack project { dir: 'D:\\Keperluan Sistem\\nextjs-starter-pack', testMode: true }
+
+ GET /api/health 200 in 1524ms (next.js: 1477ms, application-code: 47ms)
+ GET /api/users 200 in 2.1s (next.js: 2.1s, application-code: 6ms)

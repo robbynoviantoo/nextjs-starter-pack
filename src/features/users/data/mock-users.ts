@@ -1,0 +1,58 @@
+import type { User } from "@/features/users/types"
+
+export const mockUsers: User[] = [
+  {
+    id: "usr_001",
+    name: "Robby Pratama",
+    email: "robby@example.com",
+    role: "Admin",
+    status: "active",
+    lastSeen: "2026-05-29T06:12:00.000Z",
+    createdAt: "2026-05-01T03:10:00.000Z",
+  },
+  {
+    id: "usr_002",
+    name: "Dina Maheswari",
+    email: "dina@example.com",
+    role: "Finance",
+    status: "active",
+    lastSeen: "2026-05-28T15:40:00.000Z",
+    createdAt: "2026-04-18T08:00:00.000Z",
+  },
+  {
+    id: "usr_003",
+    name: "Bagas Wicaksono",
+    email: "bagas@example.com",
+    role: "Support",
+    status: "invited",
+    lastSeen: "2026-05-25T09:20:00.000Z",
+    createdAt: "2026-05-21T04:30:00.000Z",
+  },
+  {
+    id: "usr_004",
+    name: "Maya Kirana",
+    email: "maya@example.com",
+    role: "Member",
+    status: "active",
+    lastSeen: "2026-05-29T01:55:00.000Z",
+    createdAt: "2026-04-03T11:15:00.000Z",
+  },
+  {
+    id: "usr_005",
+    name: "Ardi Gunawan",
+    email: "ardi@example.com",
+    role: "Member",
+    status: "blocked",
+    lastSeen: "2026-05-12T13:08:00.000Z",
+    createdAt: "2026-03-20T12:05:00.000Z",
+  },
+  {
+    id: "usr_006",
+    name: "Salsa Nadine",
+    email: "salsa@example.com",
+    role: "Support",
+    status: "active",
+    lastSeen: "2026-05-27T07:42:00.000Z",
+    createdAt: "2026-02-17T10:22:00.000Z",
+  },
+]
